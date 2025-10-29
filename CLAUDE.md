@@ -1,0 +1,1 @@
+I am not a coder or a technical person, please give high level explanations for things so I know exactly what to do.
